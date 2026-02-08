@@ -1,0 +1,73 @@
+ /* By Ojo Yusuf Abdulazeez
+        6/5/2024 
+        Part of discord double sidebar i designed
+        */
+
+body{
+    height: 3000px;
+}
+
+.container{
+    display: flex;
+}
+
+.side-bar1{
+    background-color: rgba(0, 0, 0, 0.8);
+    position:fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;  
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.profile-image{
+    height: 50px;
+    width: 50px;
+    object-fit: cover;
+    border-radius: 30px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    
+}
+
+/* sidebar 2 */
+.side-bar2{
+    background-color: rgba(0, 0, 0, 0.7);
+    position:fixed;
+    top: 0;
+    left: 70px;
+    bottom: 0;  
+    width: 180px;
+    padding-left: 10px;
+    padding-top: 10px;
+    padding-right: 10px;
+}
+
+.info-view{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.info{
+    color: white;
+    padding-left: 10px;
+}
+
+.plus-sign-button{
+    color: rgb(170, 167, 167);
+    padding-right: 10px;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.info-list{
+    color: rgb(202, 197, 197);
+    padding-left: 10px;
+    font-size: 18px;
+    margin-bottom: 10px;
+
+}
